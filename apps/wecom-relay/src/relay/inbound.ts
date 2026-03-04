@@ -17,7 +17,7 @@ const BINDING_SUCCESS_MSG: Record<string, string> = {
 };
 
 const REBIND_WARNING_MSG: Record<string, string> = {
-  zh: "⚠️ 提醒：EasyClaw（爪爪）仅支持一个微信号连接一个实例。本次扫码成功后，你之前绑定的 EasyClaw 实例将不再能收到你的微信消息。如需清理，请在之前的 EasyClaw 客户端中删除已失效的微信绑定。",
+  zh: "⚠️ 提醒：EasyClaw（小布丁）仅支持一个微信号连接一个实例。本次扫码成功后，你之前绑定的 EasyClaw 实例将不再能收到你的微信消息。如需清理，请在之前的 EasyClaw 客户端中删除已失效的微信绑定。",
   en: "⚠️ Heads up: EasyClaw only supports connecting one WeChat account to one instance. After this new binding, your previously linked EasyClaw instance will no longer receive your WeChat messages. To clean up, please remove the invalid WeChat binding from your previous EasyClaw client.",
 };
 

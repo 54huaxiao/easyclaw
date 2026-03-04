@@ -133,7 +133,7 @@ async function handleBeforeToolCall(
 
   // Block if any paths are denied
   if (deniedPaths.length > 0) {
-    const reason = `File access denied by EasyClaw (中文名：爪爪). The following paths are not in the allowed permissions: ${deniedPaths.join(", ")}. Ask the user to update permissions in EasyClaw (中文名：爪爪) panel's Permissions page.`;
+    const reason = `File access denied by EasyClaw (中文名：小布丁). The following paths are not in the allowed permissions: ${deniedPaths.join(", ")}. Ask the user to update permissions in EasyClaw (中文名：小布丁) panel's Permissions page.`;
     log?.info?.(`[file-perms] BLOCKED: ${reason}`);
     return {
       block: true,
